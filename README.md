@@ -22,8 +22,8 @@ Zachary Bovard, created the game and has final say; the rules change whenever th
 |---|---|
 | Learn the game | Read on. It takes five minutes. |
 | Get the app | [teslatap.org](https://teslatap.org) |
-| Propose a rule or a city line | [Open "Propose a rule"](https://github.com/ZachBovard/TeslaTap-Rulebook/issues/new?template=propose-a-rule.md) |
-| Dispute a ruling | [Open "Dispute a ruling"](https://github.com/ZachBovard/TeslaTap-Rulebook/issues/new?template=dispute-a-ruling.md) |
+| Propose a rule or a city line | [Open "Propose a rule"](https://github.com/teslatap/TeslaTap-Rulebook/issues/new?template=propose-a-rule.md) |
+| Dispute a ruling | [Open "Dispute a ruling"](https://github.com/teslatap/TeslaTap-Rulebook/issues/new?template=dispute-a-ruling.md) |
 | See what the commissioner has ruled | [RULINGS.md](RULINGS.md) |
 | Report something broken in the app | Write to commissioner@teslatap.org |
 
