@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "changes": "Rulebook v1. The same rules that are built into the app.",
+  "cityName": "Kansas City",
+  "noCountColor": "White",
+  "basePoints": 1,
+  "customPoints": 2,
+  "cybertruckPoints": 3,
+  "customCybertruckBonus": 1,
+  "twinBonus": 1,
+  "strikeLimit": 3,
+  "gamesToWinMatch": 3,
+  "maxPlayers": 6,
+  "challengeSeconds": 5
+}
